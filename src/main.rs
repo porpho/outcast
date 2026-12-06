@@ -75,6 +75,11 @@ fn main() -> eframe::Result {
         .with_app_id("outcast")
         .with_inner_size([1080.0, 720.0])
         .with_min_inner_size([900.0, 600.0]);
+    if let Ok(img) = image::load_from_memory(include_bytes!("../packaging/outcast-256.png")) {
+        let img = img.to_rgba8();
+        let (width, height) = img.dimensions();
+        viewport = viewport.with_icon(egui::IconData { rgba: img.into_raw(), width, height });
+    }
     if screenshot.is_some() {
         viewport = viewport.with_active(false);
         #[cfg(target_os = "windows")]

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Outcast
+GenericName=Wireless Display
+Comment=Cast your desktop to Miracast TVs, adapters and PCs
+Exec=outcast
+Icon=outcast
+Terminal=false
+Categories=AudioVideo;Video;Network;Utility;
+Keywords=Miracast;cast;wireless;display;TV;screen;mirror;projector;
+StartupWMClass=outcast

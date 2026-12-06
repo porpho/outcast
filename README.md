@@ -6,6 +6,22 @@ Outcast is a Miracast *sender* for Linux. It does on Linux what the wireless dis
 
 A project by Paolo Ciccone, written with Craft Anything. Released under the MIT License.
 
+![Outcast, with a display picked and ready to extend the desktop onto it](docs/screenshot.png)
+
+## Install
+
+Download the latest package from the [Releases page](https://github.com/porpho/outcast/releases/latest).
+
+**Debian, Ubuntu, Linux Mint, Pop!_OS and other Debian-based systems** (64-bit PC):
+
+```sh
+sudo apt install ./outcast_0.1.0_amd64.deb
+```
+
+This also installs `ffmpeg` and `xrandr` if they are missing. Outcast then appears in your applications menu.
+
+The package needs a recent system: Debian 13, Ubuntu 24.04 or newer, or another distribution with glibc 2.39 or later.
+
 ## What it does
 
 1. **Finds displays.** It lists the Miracast receivers it can find:
@@ -36,6 +52,13 @@ Outcast is written in Rust and uses [egui](https://github.com/emilk/egui) for it
 ```sh
 cargo build --release
 ./target/release/outcast
+```
+
+To make the installable packages (results go to `target/packages/`):
+
+```sh
+packaging/build-packages.sh deb        # Debian package
+packaging/build-packages.sh appimage   # AppImage (downloads the pinned appimagetool)
 ```
 
 ## Command-line options

@@ -144,6 +144,24 @@ impl App {
                 app.manual.push(r);
             }
         }
+        // Picture aid for the README: LWD_DEMO=1 shows two made-up displays
+        // instead of searching the real network.
+        if std::env::var_os("LWD_DEMO").is_some() {
+            for (name, ip, detail) in [
+                ("Living Room TV", "192.168.1.40", "Miracast over your network"),
+                ("Meeting Room Adapter", "192.168.1.57", "Miracast over your network"),
+            ] {
+                if let Ok(mut r) = scan::manual(ip) {
+                    r.name = name.into();
+                    r.via = Via::Network;
+                    r.detail = detail.into();
+                    if app.selected.is_none() {
+                        app.selected = Some(r.id.clone());
+                    }
+                    app.manual.push(r);
+                }
+            }
+        }
         if std::env::var("LWD_MODE").map(|m| m == "duplicate").unwrap_or(false) {
             app.mode = ModeKind::Duplicate;
         }
@@ -167,6 +185,9 @@ impl App {
     }
 
     fn rescan_with(&mut self, ctx: &egui::Context, sweep: bool) {
+        if std::env::var_os("LWD_DEMO").is_some() {
+            return;
+        }
         if !self.scanning_net {
             self.scanning_net = true;
             self.scanning_ports = sweep;
