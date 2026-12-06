@@ -20,7 +20,16 @@ sudo apt install ./outcast_0.1.0_amd64.deb
 
 This also installs `ffmpeg` and `xrandr` if they are missing. Outcast then appears in your applications menu.
 
-The package needs a recent system: Debian 13, Ubuntu 24.04 or newer, or another distribution with glibc 2.39 or later.
+**Any other distribution** (64-bit PC): download the AppImage, make it executable and run it:
+
+```sh
+chmod +x Outcast-0.1.0-x86_64.AppImage
+./Outcast-0.1.0-x86_64.AppImage
+```
+
+With the AppImage, install `ffmpeg` and `xrandr` yourself, using your distribution's package manager.
+
+Both packages need a recent system: Debian 13, Ubuntu 24.04 or newer, or another distribution with glibc 2.39 or later.
 
 ## What it does
 
