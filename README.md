@@ -106,6 +106,14 @@ packaging/build-packages.sh appimage   # AppImage (downloads the pinned appimage
 
 Tested with a 4K wireless display adapter on KDE Plasma (X11) with an NVIDIA graphics card, in both Duplicate and Extend modes. 4K casting and the Wayland paths are new and need more testing; reports are welcome.
 
+## A Special Thanks To The ArtCraft people
+
+This project has been possible because of the generosity of the ArtCraft developers. While I developed code for 40 years, mainly C/C++, I could not have done this in my spare time. Linux did not have, to my knowledge, as really workable solution for Miracast. With Craft Anything I was able to build this app in between projects and test it with ease. We are really at the dawn of a new era. Thanks!
+
+## If you find Outcast useful...
+
+I would love to know. You can email me at outcast@paoloportraits.com with a simple note; like "I just used outcast to make a BNI presentation." Anything. Thanks!
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
