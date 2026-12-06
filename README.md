@@ -4,7 +4,19 @@
 
 Outcast is a Miracast *sender* for Linux. It does on Linux what the wireless display tools on other systems do: it finds Miracast receivers, such as wireless display adapters, smart TVs and dongles, and sends your picture and sound to them.
 
-A project by Paolo Ciccone, written with Craft Anything. Released under the MIT License.
+## Who is this for
+
+Outcast is perfect for business people who need to make presentations on large TV screens. Just bring your Linux laptop and a Microsoft Wireless Adapter, plug the adapter into the TV, launch Outcast and you are in business. 
+
+Outcast is also perfect for artwork demos at the client's location.
+
+Lastly, photographers and cinematographers who want to use large TVs as virtual background can use Outcast to show the background for their scene. A "poor man's Christopher Nolan background" of sorts ;)
+
+
+
+This project by Paolo Ciccone, written with Craft Anything. Released under the MIT License. There is no support whatsoever but if you have any feedback, please let me know. I'll do what I can.
+
+This was tested only under MX Linux 25, with KDE Plasma 6.
 
 ![Outcast, with a display picked and ready to extend the desktop onto it](docs/screenshot.png)
 
